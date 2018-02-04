@@ -1,5 +1,5 @@
 Welcome to the libraryApp wiki!
-(Best Viewed In Google Chrome Version 64.0.3282.140 (Official Build) )
+### (Best Viewed In Google Chrome Version 64.0.3282.140 (Official Build) )
 # How to Install ?
 
 1. Run command `npm install` to install all the necessary dependencies
